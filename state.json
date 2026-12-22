@@ -1,12 +1,13 @@
 {
  "sent": [
   "2026-12-22|NAS100|fill",
+  "2026-12-22|NAS100|flat",
   "2026-12-22|NAS100|setup",
   "2026-12-22|USDJPY-LON|fill",
   "2026-12-22|USDJPY-LON|flat",
   "2026-12-22|USDJPY-LON|setup",
   "2026-12-22|USDJPY-NY|skip"
  ],
- "last_run": "2026-12-22T15:36:31-05:00",
+ "last_run": "2026-12-22T16:15:04-05:00",
  "chat_id": "1438659171"
 }
