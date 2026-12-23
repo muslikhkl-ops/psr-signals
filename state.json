@@ -10,9 +10,10 @@
   "2026-12-23|NAS100|fill",
   "2026-12-23|NAS100|setup",
   "2026-12-23|USDJPY-LON|fill",
+  "2026-12-23|USDJPY-LON|flat",
   "2026-12-23|USDJPY-LON|setup",
   "2026-12-23|USDJPY-NY|skip"
  ],
- "last_run": "2026-12-23T11:15:23-05:00",
+ "last_run": "2026-12-23T12:00:53-05:00",
  "chat_id": "1438659171"
 }
