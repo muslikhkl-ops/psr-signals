@@ -15,8 +15,9 @@
   "2026-12-23|USDJPY-LON|setup",
   "2026-12-23|USDJPY-NY|skip",
   "2026-12-24|USDJPY-LON|fill",
-  "2026-12-24|USDJPY-LON|setup"
+  "2026-12-24|USDJPY-LON|setup",
+  "2026-12-24|USDJPY-NY|skip"
  ],
- "last_run": "2026-12-24T07:24:58-05:00",
+ "last_run": "2026-12-24T08:29:42-05:00",
  "chat_id": "1438659171"
 }
